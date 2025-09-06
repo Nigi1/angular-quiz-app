@@ -30,10 +30,10 @@ questions. After completing the quiz, the result should be displayed."
 
 ```
 # Clone the repository
-git clone https://github.com/your-username/AngularQuizApp.git
+git clone https://github.com/your-username/angular-quiz-app.git
 
 # Navigate into the project folder
-cd AngularQuizApp
+cd angular-quiz-app
 
 # Install dependencies
 npm install
